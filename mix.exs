@@ -61,16 +61,17 @@ defmodule Vault.MixProject do
 
   defp description do
     "
-    Highly configurable library for HashiCorp's Vault - handles authentication
-    for multiple backends, and reading, writing, listing, and deleting secrets
-    for a variety of engines.
+    Configurable client for Hashicorps vault.
+    Branched from https://github.com/matthewoden/libvault, whose author seems
+    the have disappeared from the internet in April of 2025.
     "
   end
 
   defp package do
     [
       files: ["lib", "mix.exs", "README.md", "LICENSE.md"],
-      maintainers: ["Matthew Oden Potter"],
+      name: "libvault",
+      organization: "givve",
       licenses: ["MIT"],
       links: %{GitHub: @source_url}
     ]
